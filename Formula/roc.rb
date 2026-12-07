@@ -38,8 +38,8 @@ class Roc < Formula
   # `brew test` runs this revision's CI script on the examples that pin this formula's Roc version.
   # Follows roc-lang.org's examples.json once its examples pin this version.
   resource "examples" do
-    url "https://github.com/roc-lang/examples/archive/96a3521dc8cc41abd47e8f3d79942062f8a8f261.tar.gz"
-    sha256 "eae6a55abade2f7911dad0c68631121eda4b4ceb13b69d224c5a59cb8b364666"
+    url "https://github.com/roc-lang/examples/archive/0e4861707807274b2772ff37128f0fa87a78a5cb.tar.gz"
+    sha256 "796df7feb675d4a608887837814f0f58e62e17873e23f8affc6b7915ecc01217"
   end
 
   def install
